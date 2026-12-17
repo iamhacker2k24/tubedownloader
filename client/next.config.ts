@@ -5,6 +5,9 @@ const nextConfig: NextConfig = {
   /* config options here */
   allowedDevOrigins: ["*"],
   outputFileTracingRoot: path.join(__dirname, ".."),
+  outputFileTracingIncludes: {
+    "/api/extract": ["../back/**/*"],
+  },
   serverExternalPackages: ["a2zdownloader", "jsdom"],
   experimental: {
     agentFeedback: true,
