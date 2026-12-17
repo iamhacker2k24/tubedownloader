@@ -1,0 +1,10 @@
+{
+  "name": "back",
+  "version": "1.0.0",
+  "description": "Backend extractor wrapper for A2ZDownloader",
+  "main": "index.js",
+  "type": "commonjs",
+  "dependencies": {
+    "a2zdownloader": "file:./a2zdownloader-0.1.0.tgz"
+  }
+}
