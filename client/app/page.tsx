@@ -54,13 +54,18 @@ export default function HomePage() {
 
       const data = (await response.json()) as VideoExtractResponse;
       if (!response.ok || !data.ok) {
-        setError(data.error || "Could not extract download links for this URL.");
+        setError(
+          data.error ||
+            "Unable to fetch download links right now. Please try again later or contact the developer to fix this issue."
+        );
         return;
       }
 
       setResult(data);
     } catch {
-      setError("Network error while extracting links. Please try again.");
+      setError(
+        "Unable to connect right now. Please try again later or contact the developer to fix this issue."
+      );
     } finally {
       setLoading(false);
     }
