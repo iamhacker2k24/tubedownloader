@@ -1,4 +1,12 @@
+import type { Metadata } from "next";
 import { LegalPageShell } from "@/components/LegalPageShell";
+
+export const metadata: Metadata = {
+  title: "Privacy Policy",
+  description:
+    "Privacy Policy for A2ZDownloader explaining URL processing, no media storage, and local theme preferences.",
+  alternates: { canonical: "/privacy" },
+};
 
 export default function PrivacyPage() {
   return (

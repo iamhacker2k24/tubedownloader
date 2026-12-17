@@ -1,4 +1,12 @@
+import type { Metadata } from "next";
 import { LegalPageShell } from "@/components/LegalPageShell";
+
+export const metadata: Metadata = {
+  title: "FAQ & Help",
+  description:
+    "Frequently asked questions about A2ZDownloader, supported platforms, video/audio formats, and educational usage.",
+  alternates: { canonical: "/faq" },
+};
 
 const FAQS = [
   {

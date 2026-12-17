@@ -1,4 +1,12 @@
+import type { Metadata } from "next";
 import { LegalPageShell } from "@/components/LegalPageShell";
+
+export const metadata: Metadata = {
+  title: "DMCA & Copyright Policy",
+  description:
+    "DMCA and copyright compliance policy for A2ZDownloader.",
+  alternates: { canonical: "/dmca" },
+};
 
 export default function DmcaPage() {
   return (

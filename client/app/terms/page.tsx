@@ -1,4 +1,12 @@
+import type { Metadata } from "next";
 import { LegalPageShell } from "@/components/LegalPageShell";
+
+export const metadata: Metadata = {
+  title: "Terms & Conditions",
+  description:
+    "Terms and Conditions for using A2ZDownloader for educational and personal reference purposes.",
+  alternates: { canonical: "/terms" },
+};
 
 export default function TermsPage() {
   return (
