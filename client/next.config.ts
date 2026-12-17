@@ -1,8 +1,10 @@
+import path from "node:path";
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   /* config options here */
   allowedDevOrigins: ["*"],
+  outputFileTracingRoot: path.join(__dirname, ".."),
   serverExternalPackages: ["a2zdownloader", "jsdom"],
   experimental: {
     agentFeedback: true,
