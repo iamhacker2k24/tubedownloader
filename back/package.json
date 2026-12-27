@@ -5,6 +5,6 @@
   "main": "index.js",
   "type": "commonjs",
   "dependencies": {
-    "a2zdownloader": "file:./a2zdownloader-0.1.0.tgz"
+    "a2zdownloader": "file:./a2zdownloader-0.2.0.tgz"
   }
 }
