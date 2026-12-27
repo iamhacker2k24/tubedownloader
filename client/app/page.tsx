@@ -8,6 +8,7 @@ import { FormatList } from "@/components/FormatList";
 import { FormatTabs } from "@/components/FormatTabs";
 import { Header } from "@/components/Header";
 import { HowToSection } from "@/components/HowToSection";
+import { SeoContentSection } from "@/components/SeoContentSection";
 import { SupportedPlatforms } from "@/components/SupportedPlatforms";
 import { UrlInputForm } from "@/components/UrlInputForm";
 import { VideoSummaryCard } from "@/components/VideoSummaryCard";
@@ -124,6 +125,7 @@ export default function HomePage() {
         <HowToSection />
         <FeaturesSection />
         <FaqAccordion />
+        <SeoContentSection />
       </main>
 
       <Footer />
